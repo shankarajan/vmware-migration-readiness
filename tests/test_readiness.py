@@ -1,6 +1,6 @@
 import pytest
 
-from readiness import InventoryError, assess, load
+from readiness import assess, load
 from readiness.__main__ import main
 
 EXAMPLE = "examples/inventory.csv"
