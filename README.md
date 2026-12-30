@@ -33,17 +33,9 @@ Held: billing, imaging
 
 ![Workflow from a vCenter inventory, through assessment and migration tools, to the target platform](docs/architecture.svg)
 
-```mermaid
-flowchart LR
-    I[inventory.csv] --> L[Validate every row]
-    L --> C[Check each VM]
-    C --> A[Group by application]
-    A --> B{Any VM blocked?}
-    B -- Yes --> H[Hold the application]
-    B -- No --> W[Add to a wave<br/>smallest first]
-    H --> F[Fix, then run again]
-    F --> I
-```
+Open and edit in draw.io: [architecture](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fvmware-migration-readiness%2Fmain%2Fdocs%2Farchitecture.drawio) · [workflow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fshankarajan%2Fvmware-migration-readiness%2Fmain%2Fdocs%2Fworkflow.drawio)
+
+![From inventory to migration waves, as a flowchart](docs/workflow.svg)
 
 ## What it checks
 
@@ -115,6 +107,11 @@ You can also build the file by hand or from another export. It needs these colum
 - [ ] Source VM powered off and kept unchanged until an agreed date
 - [ ] Decision made on what happens to new data if you roll back
 
+## Full guides for each target
+
+- [VMware to Nutanix AHV](https://github.com/shankarajan/vmware-to-nutanix-ahv): hardware, vendors, build, cutover and faults
+- [VMware to Azure](https://github.com/shankarajan/vmware-to-azure) and [VMware to AWS](https://github.com/shankarajan/vmware-to-aws): landing zone, replication, cutover and faults
+
 ## Staying on VMware for now?
 
 The [VMware, VCF and NSX use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/vmware-use-cases.md) cover upgrades, patching and firewall review.
@@ -132,7 +129,7 @@ Treat a real inventory as confidential. It describes your environment, so do not
 ```text
 vmware-migration-readiness/
 ├── .github/workflows/tests.yml    runs the tests on every change
-├── docs/architecture.svg
+├── docs/               diagrams, as images and editable draw.io files
 ├── examples/inventory.csv         fictional data to try
 ├── readiness/
 │   ├── assess.py                  checks and wave planning
@@ -158,4 +155,4 @@ Issues and pull requests are welcome. Please use made-up names, never a real inv
 
 ## License and trademarks
 
-[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by Broadcom, Nutanix, Microsoft or Amazon. Product names are trademarks of their owners.
+[MIT](LICENSE). This is an independent project, not affiliated with or endorsed by Broadcom, Nutanix, Microsoft or Amazon. Diagrams were made with draw.io. Product names and icons belong to their owners.
