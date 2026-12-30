@@ -1,0 +1,7 @@
+name,application,owner,guest_os,firmware,disk_gb,snapshots,raw_device_mapping,shared_disk,passthrough_device,virtual_tpm
+web-01,storefront,web-team,Ubuntu Linux (64-bit),efi,80,0,false,false,false,false
+web-02,storefront,web-team,Ubuntu Linux (64-bit),efi,80,2,false,false,false,false
+wiki-01,wiki,,Microsoft Windows Server 2022 (64-bit),efi,120,0,false,false,false,false
+sql-01,billing,data-team,Microsoft Windows Server 2019 (64-bit),efi,900,0,true,true,false,false
+sql-02,billing,data-team,Microsoft Windows Server 2019 (64-bit),efi,900,0,true,true,false,false
+gpu-01,imaging,research,Ubuntu Linux (64-bit),efi,500,0,false,false,true,false
