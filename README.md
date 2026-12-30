@@ -115,6 +115,10 @@ You can also build the file by hand or from another export. It needs these colum
 - [ ] Source VM powered off and kept unchanged until an agreed date
 - [ ] Decision made on what happens to new data if you roll back
 
+## Staying on VMware for now?
+
+The [VMware, VCF and NSX use cases](https://github.com/shankarajan/enterprise-ops-skills/blob/main/examples/vmware-use-cases.md) cover upgrades, patching and firewall review.
+
 ## Limits
 
 - It does not check performance, network dependencies, licensing or guest support on the target.
